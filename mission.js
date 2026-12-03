@@ -57,7 +57,11 @@ if (hascoupon == true) {
 
 console.log(`${course} ${weekGroup} ${member} -> 월 수강료 ${total}원`);
 
-for (let i = 1; i <= 6; i++) {
+for (let i = 1; i <= 10; i++) {
   months = total * i;
   console.log(`${i}월 수강료: ${months}원`);
+  if (months > 300000) {
+    console.log(`${i}개월 째에 누적 ${months}원으로 30만 원 이상이 됩니다.`);
+    break;
+  }
 }
